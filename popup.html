@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dialup AI Sound</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>Dialup AI Sound</h1>
+      <label class="toggle-row">
+        <span>Enable sound while generating</span>
+        <input id="enabledToggle" type="checkbox" />
+      </label>
+      <label class="slider-row" for="volumeRange">
+        <span>Volume</span>
+        <input id="volumeRange" type="range" min="0" max="100" step="1" />
+      </label>
+      <p id="statusText" class="status"></p>
+      <section class="stats">
+        <div class="stats-row">
+          <p id="waitedText" class="waited"></p>
+          <button
+            id="resetStatsBtn"
+            class="icon-btn"
+            type="button"
+            title="Reset waited time and start date"
+            aria-label="Reset waited time"
+          >
+            ↻
+          </button>
+        </div>
+      </section>
+      <p id="tipFooter" class="tip-footer" hidden>
+        <a
+          id="tipLink"
+          class="tip-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Tip (optional)</a
+        >
+      </p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
